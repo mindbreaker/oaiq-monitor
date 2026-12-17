@@ -19,7 +19,7 @@ $1 $2
 .quantity
 /gtm.js
 /pixel-config/v1/
-0.1.105
+0.1.106
 00
 :denied
 :disabled
@@ -65,6 +65,7 @@ Web Crypto SHA-256 timed out
 __oaiq_consent
 __oaiq_domain_probe
 __obref
+__oppcref
 __oppref
 _klOnsite
 _learnq
@@ -120,6 +121,7 @@ cc-type
 ch
 change
 checkout
+checkout_started
 city
 class
 click
@@ -250,6 +252,7 @@ hello
 hello_ack
 hidden
 home
+host
 ht
 html
 http:
@@ -291,6 +294,7 @@ is_first_consent_grant_in_session
 is_first_visit_in_session
 it
 itemprop
+items_added
 jp
 js
 keydown
@@ -341,6 +345,7 @@ omit
 on
 one-time-code
 openai::sdk_init
+oppcref
 oppref
 opt_out
 order_created
@@ -383,6 +388,7 @@ select
 send_beacon_failed
 sg
 shipping
+site
 src
 st
 state

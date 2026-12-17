@@ -1,9 +1,9 @@
 {
   "url": "https://bzrcdn.openai.com/sdk/oaiq.min.js",
-  "checked_at": "2026-11-14T02:29:02.371Z",
-  "last_modified": "Sat, 14 Nov 2026 02:24:44 GMT",
+  "checked_at": "2026-12-17T08:33:35.810Z",
+  "last_modified": "Thu, 17 Dec 2026 01:33:48 GMT",
   "etag": null,
-  "bytes": 118496,
-  "sha256": "eda67b34459af2a0d62666a6c8b1e6bc023dad3b25cf6c52d4f92b89fd1fc168",
-  "string_count": 429
+  "bytes": 119480,
+  "sha256": "c91b278a1889cbd7857ce6e0c36bdf013496989bccb55f0bf8ee94e1822eee14",
+  "string_count": 435
 }
